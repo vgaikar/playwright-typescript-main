@@ -1,0 +1,22 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+.env
+/debug
+logs/
+tests-example
+example.*
+*.log
+allure-results
+allure-report/
+
+# Auth session storage
+storageStates/
+
+# Environment-specific auth configs (IMP: contain secrets so never be pushed to git on security ground)
+config/env/*.json
